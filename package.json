@@ -1,0 +1,17 @@
+{
+  "name": "sparkbay-carwash",
+  "version": "1.0.0",
+  "description": "SparkBay — car wash operations management system (MVC, Node/Express, JSON store)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node src/seed.js",
+    "reset": "node src/seed.js --force"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

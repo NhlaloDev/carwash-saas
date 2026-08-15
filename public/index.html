@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B3D6B">
+<title>SparkBay — car wash operations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B3D6B'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='16' font-weight='bold' fill='%23FFC400' text-anchor='middle'%3ESB%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- Sign in ------------------------------------------------------------- -->
+<div id="signin" class="signin" hidden>
+  <div class="signin__panel">
+    <div class="signin__brand">
+      <span class="mark">SB</span>
+      <div>
+        <h1>SparkBay</h1>
+        <p>Car wash operations</p>
+      </div>
+    </div>
+    <form id="signin-form" class="signin__form" novalidate>
+      <label class="field">
+        <span class="field__label">Username</span>
+        <input name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+      </label>
+      <label class="field">
+        <span class="field__label">Password</span>
+        <input name="password" type="password" autocomplete="current-password" required>
+      </label>
+      <p id="signin-error" class="notice notice--error" hidden></p>
+      <button class="btn btn--accent btn--block" type="submit">Sign in</button>
+    </form>
+    <p class="signin__hint">Trouble signing in? Ask the owner to reset your password.</p>
+  </div>
+</div>
+
+<!-- Application --------------------------------------------------------- -->
+<div id="app" class="app" hidden>
+  <header class="topbar">
+    <button class="topbar__menu" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+    </button>
+    <a class="topbar__brand" href="#/">
+      <span class="mark">SB</span>
+      <span class="topbar__title">SparkBay</span>
+    </a>
+    <div class="topbar__meta">
+      <span id="topbar-branch" class="topbar__branch"></span>
+      <span id="topbar-date" class="topbar__date"></span>
+    </div>
+    <button class="topbar__user" id="account-btn">
+      <span id="topbar-initials" class="avatar"></span>
+      <span class="topbar__usermeta">
+        <strong id="topbar-name"></strong>
+        <small id="topbar-role"></small>
+      </span>
+    </button>
+  </header>
+
+  <nav class="sidenav" id="sidenav" aria-label="Sections"></nav>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <main class="main" id="view" tabindex="-1"></main>
+
+  <nav class="tabbar" id="tabbar" aria-label="Main"></nav>
+</div>
+
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<div id="modal-root"></div>
+
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>
